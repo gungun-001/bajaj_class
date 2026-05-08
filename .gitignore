@@ -1,0 +1,19 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# System
+.DS_Store
+Thumbs.db
+
+# Build output
+target/
+out/
+build/
+*.class
+*.jar
+
+# Environment
+.env
+.env.local
